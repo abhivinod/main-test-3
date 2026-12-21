@@ -1,0 +1,41 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+.navbar {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+.hero {
+  text-align: center;
+  padding: 50px;
+}
+#color-switcher {
+  background-color: #ffffff;
+  color: #121212;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.counters {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+}
+.counter {
+  margin: 0 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+.counter[data-count='1000']::after {
+  content: 'Projects';
+}
+.counter[data-count='500']::after {
+  content: 'Clients';
+}
+.counter[data-count='200']::after {
+  content: 'Hours';
+}
